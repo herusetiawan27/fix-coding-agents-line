@@ -4,7 +4,7 @@ import os
 
 ENTRY = (
     "Never invent an API or claim done untested: grep the code/docs for "
-    "each call, run the failing test and its neighbors before and after "
+    "each call, run the failing test and neighboring tests before and after "
     "the smallest fix, and report what you could not verify."
 )
 
